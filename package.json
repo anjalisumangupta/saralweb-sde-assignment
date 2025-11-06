@@ -1,0 +1,18 @@
+{
+    "name": "saralweb-sde-assignment",
+    "version": "1.0.0",
+    "description": "Node.js solution for the Saralweb SDE Interview Challenge: Merge Discontinuous Time Ranges.",
+    "main": "mergeTimeRanges.js",
+    "scripts": {
+        "start": "node index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "nodejs",
+        "javascript",
+        "intervals",
+        "algorithm"
+    ],
+    "author": "Anjali Gupta",
+    "license": "ISC"
+}
