@@ -1,7 +1,4 @@
-# Saralweb SDE Assignment – November 2025 
-
-### Problem: Merge Discontinuous Time Ranges  
-**Candidate :** Anjali Gupta  
+### Problem: Merge Discontinuous Time Ranges   
 
 ## Problem Statement
 Implement a Node.js module to **merge discontinuous time ranges**.  
